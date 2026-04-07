@@ -1,0 +1,243 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNgW0s9pGTeS78+AU+AvJ+N",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/jashandeep-kaur2220/CODING/blob/main/LAB2/25125026\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 10,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xLGLpIrbRPhb",
+        "outputId": "c1a47fcb-6ff6-40ad-a0d1-3dca8daba254"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "13\n",
+            "1000\n",
+            "3.3333333333333335\n",
+            "3.3333333333333335\n",
+            "10+3\n"
+          ]
+        }
+      ],
+      "source": [
+        "x=10\n",
+        "y=3\n",
+        "print(x+y)\n",
+        "print(x**y)\n",
+        "print(x/y)\n",
+        "print(x/float(y))\n",
+        "print(str(x)+\"+\"+str(y)) #casting integer as string"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def sign(nm):\n",
+        "  if nm==0:\n",
+        "    print(\"zero\")\n",
+        "  elif nm>0 :\n",
+        "    print(\"positive\")\n",
+        "  else :\n",
+        "    print(\"negative\")\n",
+        "\n",
+        "num=int(input(\"enter the value of x:\"))\n",
+        "sign(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "niDM_gfgXR3V",
+        "outputId": "50e3b22b-d5c8-4f27-af53-3c478ade8170"
+      },
+      "execution_count": 46,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter the value of x:4\n",
+            "positive\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        ":"
+      ],
+      "metadata": {
+        "id": "0Bkf--W1kKi-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "names=['zach','jay']\n",
+        "names[0]='zach'\n",
+        "names.append('richard')\n",
+        "print(len(names)==3)\n",
+        "print(names)\n",
+        "names+=['abhi','kevin']\n",
+        "print(names)\n",
+        "names=[]\n",
+        "names=list()\n",
+        "stuff=[1,['hi','bye'],-0.12,None]\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_7ocH7vaZXZo",
+        "outputId": "81920763-c607-469a-fa64-62d993a3263d"
+      },
+      "execution_count": 15,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n",
+            "['zach', 'jay', 'richard']\n",
+            "['zach', 'jay', 'richard', 'abhi', 'kevin']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "length=10\n",
+        "width=5.0\n",
+        "wdt=int(width)\n",
+        "print(\"program started\")\n",
+        "area=length*wdt\n",
+        "if area>20:\n",
+        "  print(\"area: \",area)\n",
+        "  print(\"message completed\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pJKIsj1bYoW7",
+        "outputId": "ec7b00ee-1270-46be-f5fa-f5d3d9c9ea95"
+      },
+      "execution_count": 22,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "program started\n",
+            "area:  50\n",
+            "message completed\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "phonebook={}\n",
+        "phonebook=dict()\n",
+        "phonebook={'zach':'12-37'}\n",
+        "phonebook['jay']='34-23'\n",
+        "print('zach' in phonebook)\n",
+        "print('kevin' in phonebook)\n",
+        "phonebook\n",
+        "print(phonebook['jay'])\n",
+        "del phonebook['zach']\n",
+        "print(phonebook)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ciSMirSubH8j",
+        "outputId": "fa3d00de-0358-4966-d385-f22433336a25"
+      },
+      "execution_count": 36,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n",
+            "False\n",
+            "34-23\n",
+            "{'jay': '34-23'}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "v1=[\"eeyore\",\"goofy\",\"nemo\",\"wall-e\"]\n",
+        "v2={\"eeyore\":12,\"nemo\":2,\"goofy\":42}\n",
+        "m1=v1[1:-1]\n",
+        "for n in m1:\n",
+        "  print(f\"{n} is {v2[n]} years old.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OaYyQy0-fNpT",
+        "outputId": "be707527-391c-4afc-a605-f47ebb781c78"
+      },
+      "execution_count": 37,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "goofy is 42 years old.\n",
+            "nemo is 2 years old.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "1w0tjR4so3pt"
+      },
+      "execution_count": 49,
+      "outputs": []
+    }
+  ]
+}
